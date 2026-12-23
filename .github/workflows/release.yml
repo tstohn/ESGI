@@ -20,7 +20,7 @@ jobs:
           - os: macos-15-intel
             ostag: MACOS-Intel-chip
             mac_arch: x86_64
-          - os: macos-14
+          - os: macos-15
             ostag: MACOS-Apple-Silicon-chips
             mac_arch: arm64
           - os: windows-2022
