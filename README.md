@@ -22,8 +22,8 @@ The Pipeline allows to set different mismatches for every barcode in the pattern
 
 #### SUPPORT
 
-[![Paper] If you want to read more about ESGI you can find the paper here: [ESGI](https://academic.oup.com/bib/article/27/6/bbag631/9062978).<br>
-[![Email] For any questions do not bother to open an issue or send me a quick mail for [SUPPORT](mailto:tim.stohn@yahoo.com).
+📄 If you want to read more about ESGI you can find the paper here: [ESGI](https://academic.oup.com/bib/article/27/6/bbag631/9062978).<br>
+✉️ For any questions do not bother to open an issue or send me a quick mail for [SUPPORT](mailto:tim.stohn@yahoo.com).
 
 #### Overview of ESGI:
 ![Pipeline](https://github.com/tstohn/CombinatorialIndexingPipeline/blob/master/docs/media/Overview.png)
